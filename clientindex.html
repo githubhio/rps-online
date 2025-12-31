@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>RPS Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+  <h1>Камень • Ножницы • Бумага</h1>
+
+  <div class="choices">
+    <button onclick="sendMove('rock')">🪨</button>
+    <button onclick="sendMove('scissors')">✂</button>
+    <button onclick="sendMove('paper')">📄</button>
+  </div>
+
+  <div id="status">Ожидание соперника…</div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
